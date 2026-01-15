@@ -53,6 +53,14 @@ const translations = {
     'common.observations': 'Observaciones',
     'common.all': 'Todos',
     'common.error': 'Error',
+    'common.loading': 'Cargando...',
+    'common.confirm': 'Confirmar',
+    'common.close': 'Cerrar',
+    'common.view': 'Ver',
+    'common.download': 'Descargar',
+    'common.upload': 'Subir',
+    'common.required': 'Requerido',
+    'common.optional': 'Opcional',
     
     // Validations
     'validations.title': 'Gestión de Validaciones',
@@ -66,6 +74,7 @@ const translations = {
     'validations.validation_type': 'Tipo de Validación',
     'validations.subcategory': 'Subcategoría',
     'validations.equipment': 'Equipo',
+    'validations.equipment_type': 'Tipo de Equipo',
     'validations.validity_date': 'Fecha de Vigencia',
     'validations.expiry_date': 'Fecha de Vencimiento',
     'validations.material_type': 'Tipo de Material',
@@ -88,31 +97,52 @@ const translations = {
     'validations.immediate': 'Atención inmediata',
     'validations.protocols': 'Protocolos',
     'validations.withDocumentation': 'Con documentación',
+    'validations.status': 'Estado de Validación',
+    
+    // Filters
+    'filters.title': 'Filtros de Búsqueda',
+    'filters.validation_type': 'Tipo de Validación',
+    'filters.subcategory': 'Subcategoría',
+    'filters.validation_code': 'Código de Validación',
+    'filters.material_type': 'Tipo de Material',
+    'filters.equipment_type': 'Tipo de Equipo',
+    'filters.status': 'Estado',
+    'filters.expiry_until': 'Vencimiento hasta',
+    'filters.clear_all': 'Limpiar todos los filtros',
+    'filters.apply': 'Aplicar filtros',
     
     // Validation Types
-    'validations.processes': 'Procesos',
-    'validations.cleaning': 'Limpieza',
-    'validations.analytical_methods': 'Métodos Analíticos',
-    'validations.computerized_systems': 'Sistemas Computarizados',
+    'validation_types.processes': 'Procesos',
+    'validation_types.cleaning': 'Limpieza',
+    'validation_types.analytical_methods': 'Métodos Analíticos',
+    'validation_types.computerized_systems': 'Sistemas Computarizados',
     
     // Subcategories
-    'validations.manufacturing': 'Fabricación',
-    'validations.packaging': 'Empaque',
-    'validations.assay': 'Valoración',
-    'validations.dissolution': 'Disolución',
-    'validations.impurities': 'Impurezas',
-    'validations.uniformity': 'Uniformidad de Unidades de Dosificación',
-    'validations.identification': 'Identificación',
-    'validations.traces': 'Trazas',
-    'validations.not_applicable': 'No Aplica',
-    'validations.initial_validation': 'Validación Inicial',
-    'validations.periodic_revalidation': 'Revalidación Periódica',
+    'subcategories.manufacturing': 'Fabricación',
+    'subcategories.packaging': 'Empaque',
+    'subcategories.assay': 'Valoración',
+    'subcategories.dissolution': 'Disolución',
+    'subcategories.impurities': 'Impurezas',
+    'subcategories.uniformity': 'Uniformidad de Unidades de Dosificación',
+    'subcategories.identification': 'Identificación',
+    'subcategories.traces': 'Trazas',
+    'subcategories.not_applicable': 'No Aplica',
+    'subcategories.initial_validation': 'Validación Inicial',
+    'subcategories.periodic_revalidation': 'Revalidación Periódica',
     
     // Material Types
     'material_types.raw_material': 'Materia Prima',
     'material_types.packaging_material': 'Material de Empaque',
     'material_types.finished_product': 'Producto Terminado',
     'material_types.bulk': 'Granel',
+    
+    // Equipment Types
+    'equipment_types.analytical': 'Analítico',
+    'equipment_types.production': 'Producción',
+    'equipment_types.packaging': 'Empaque',
+    'equipment_types.cleaning': 'Limpieza',
+    'equipment_types.hvac': 'HVAC',
+    'equipment_types.utility': 'Servicios',
     
     // Status
     'status.validado': 'Validado',
@@ -126,6 +156,11 @@ const translations = {
     'status.success': 'Exitoso',
     'status.failed': 'Fallido',
     'status.warning': 'Advertencia',
+    'status.active': 'Activo',
+    'status.inactive': 'Inactivo',
+    'status.pending': 'Pendiente',
+    'status.approved': 'Aprobado',
+    'status.rejected': 'Rechazado',
     
     // Products
     'products.title': 'Gestión de Productos',
@@ -241,6 +276,14 @@ const translations = {
     'common.observations': 'Observations',
     'common.all': 'All',
     'common.error': 'Error',
+    'common.loading': 'Loading...',
+    'common.confirm': 'Confirm',
+    'common.close': 'Close',
+    'common.view': 'View',
+    'common.download': 'Download',
+    'common.upload': 'Upload',
+    'common.required': 'Required',
+    'common.optional': 'Optional',
     
     // Validations
     'validations.title': 'Validation Management',
@@ -254,6 +297,7 @@ const translations = {
     'validations.validation_type': 'Validation Type',
     'validations.subcategory': 'Subcategory',
     'validations.equipment': 'Equipment',
+    'validations.equipment_type': 'Equipment Type',
     'validations.validity_date': 'Validity Date',
     'validations.expiry_date': 'Expiry Date',
     'validations.material_type': 'Material Type',
@@ -276,31 +320,52 @@ const translations = {
     'validations.immediate': 'Immediate attention',
     'validations.protocols': 'Protocols',
     'validations.withDocumentation': 'With documentation',
+    'validations.status': 'Validation Status',
+    
+    // Filters
+    'filters.title': 'Search Filters',
+    'filters.validation_type': 'Validation Type',
+    'filters.subcategory': 'Subcategory',
+    'filters.validation_code': 'Validation Code',
+    'filters.material_type': 'Material Type',
+    'filters.equipment_type': 'Equipment Type',
+    'filters.status': 'Status',
+    'filters.expiry_until': 'Expiry until',
+    'filters.clear_all': 'Clear all filters',
+    'filters.apply': 'Apply filters',
     
     // Validation Types
-    'validations.processes': 'Processes',
-    'validations.cleaning': 'Cleaning',
-    'validations.analytical_methods': 'Analytical Methods',
-    'validations.computerized_systems': 'Computerized Systems',
+    'validation_types.processes': 'Processes',
+    'validation_types.cleaning': 'Cleaning',
+    'validation_types.analytical_methods': 'Analytical Methods',
+    'validation_types.computerized_systems': 'Computerized Systems',
     
     // Subcategories
-    'validations.manufacturing': 'Manufacturing',
-    'validations.packaging': 'Packaging',
-    'validations.assay': 'Assay',
-    'validations.dissolution': 'Dissolution',
-    'validations.impurities': 'Impurities',
-    'validations.uniformity': 'Uniformity of Dosage Units',
-    'validations.identification': 'Identification',
-    'validations.traces': 'Traces',
-    'validations.not_applicable': 'Not Applicable',
-    'validations.initial_validation': 'Initial Validation',
-    'validations.periodic_revalidation': 'Periodic Revalidation',
+    'subcategories.manufacturing': 'Manufacturing',
+    'subcategories.packaging': 'Packaging',
+    'subcategories.assay': 'Assay',
+    'subcategories.dissolution': 'Dissolution',
+    'subcategories.impurities': 'Impurities',
+    'subcategories.uniformity': 'Uniformity of Dosage Units',
+    'subcategories.identification': 'Identification',
+    'subcategories.traces': 'Traces',
+    'subcategories.not_applicable': 'Not Applicable',
+    'subcategories.initial_validation': 'Initial Validation',
+    'subcategories.periodic_revalidation': 'Periodic Revalidation',
     
     // Material Types
     'material_types.raw_material': 'Raw Material',
     'material_types.packaging_material': 'Packaging Material',
     'material_types.finished_product': 'Finished Product',
     'material_types.bulk': 'Bulk',
+    
+    // Equipment Types
+    'equipment_types.analytical': 'Analytical',
+    'equipment_types.production': 'Production',
+    'equipment_types.packaging': 'Packaging',
+    'equipment_types.cleaning': 'Cleaning',
+    'equipment_types.hvac': 'HVAC',
+    'equipment_types.utility': 'Utilities',
     
     // Status
     'status.validado': 'Validated',
@@ -314,6 +379,11 @@ const translations = {
     'status.success': 'Success',
     'status.failed': 'Failed',
     'status.warning': 'Warning',
+    'status.active': 'Active',
+    'status.inactive': 'Inactive',
+    'status.pending': 'Pending',
+    'status.approved': 'Approved',
+    'status.rejected': 'Rejected',
     
     // Products
     'products.title': 'Product Management',
@@ -429,6 +499,14 @@ const translations = {
     'common.observations': 'Observações',
     'common.all': 'Todos',
     'common.error': 'Erro',
+    'common.loading': 'Carregando...',
+    'common.confirm': 'Confirmar',
+    'common.close': 'Fechar',
+    'common.view': 'Ver',
+    'common.download': 'Baixar',
+    'common.upload': 'Enviar',
+    'common.required': 'Obrigatório',
+    'common.optional': 'Opcional',
     
     // Validations
     'validations.title': 'Gestão de Validações',
@@ -442,6 +520,7 @@ const translations = {
     'validations.validation_type': 'Tipo de Validação',
     'validations.subcategory': 'Subcategoria',
     'validations.equipment': 'Equipamento',
+    'validations.equipment_type': 'Tipo de Equipamento',
     'validations.validity_date': 'Data de Validade',
     'validations.expiry_date': 'Data de Vencimento',
     'validations.material_type': 'Tipo de Material',
@@ -464,31 +543,52 @@ const translations = {
     'validations.immediate': 'Atenção imediata',
     'validations.protocols': 'Protocolos',
     'validations.withDocumentation': 'Com documentação',
+    'validations.status': 'Status da Validação',
+    
+    // Filters
+    'filters.title': 'Filtros de Pesquisa',
+    'filters.validation_type': 'Tipo de Validação',
+    'filters.subcategory': 'Subcategoria',
+    'filters.validation_code': 'Código de Validação',
+    'filters.material_type': 'Tipo de Material',
+    'filters.equipment_type': 'Tipo de Equipamento',
+    'filters.status': 'Status',
+    'filters.expiry_until': 'Vencimento até',
+    'filters.clear_all': 'Limpar todos os filtros',
+    'filters.apply': 'Aplicar filtros',
     
     // Validation Types
-    'validations.processes': 'Processos',
-    'validations.cleaning': 'Limpeza',
-    'validations.analytical_methods': 'Métodos Analíticos',
-    'validations.computerized_systems': 'Sistemas Computadorizados',
+    'validation_types.processes': 'Processos',
+    'validation_types.cleaning': 'Limpeza',
+    'validation_types.analytical_methods': 'Métodos Analíticos',
+    'validation_types.computerized_systems': 'Sistemas Computadorizados',
     
     // Subcategories
-    'validations.manufacturing': 'Fabricação',
-    'validations.packaging': 'Embalagem',
-    'validations.assay': 'Valoração',
-    'validations.dissolution': 'Dissolução',
-    'validations.impurities': 'Impurezas',
-    'validations.uniformity': 'Uniformidade de Unidades de Dosagem',
-    'validations.identification': 'Identificação',
-    'validations.traces': 'Traços',
-    'validations.not_applicable': 'Não Aplicável',
-    'validations.initial_validation': 'Validação Inicial',
-    'validations.periodic_revalidation': 'Revalidação Periódica',
+    'subcategories.manufacturing': 'Fabricação',
+    'subcategories.packaging': 'Embalagem',
+    'subcategories.assay': 'Valoração',
+    'subcategories.dissolution': 'Dissolução',
+    'subcategories.impurities': 'Impurezas',
+    'subcategories.uniformity': 'Uniformidade de Unidades de Dosagem',
+    'subcategories.identification': 'Identificação',
+    'subcategories.traces': 'Traços',
+    'subcategories.not_applicable': 'Não Aplicável',
+    'subcategories.initial_validation': 'Validação Inicial',
+    'subcategories.periodic_revalidation': 'Revalidação Periódica',
     
     // Material Types
     'material_types.raw_material': 'Matéria Prima',
     'material_types.packaging_material': 'Material de Embalagem',
     'material_types.finished_product': 'Produto Acabado',
     'material_types.bulk': 'Granel',
+    
+    // Equipment Types
+    'equipment_types.analytical': 'Analítico',
+    'equipment_types.production': 'Produção',
+    'equipment_types.packaging': 'Embalagem',
+    'equipment_types.cleaning': 'Limpeza',
+    'equipment_types.hvac': 'HVAC',
+    'equipment_types.utility': 'Utilidades',
     
     // Status
     'status.validado': 'Validado',
@@ -502,6 +602,11 @@ const translations = {
     'status.success': 'Sucesso',
     'status.failed': 'Falhou',
     'status.warning': 'Aviso',
+    'status.active': 'Ativo',
+    'status.inactive': 'Inativo',
+    'status.pending': 'Pendente',
+    'status.approved': 'Aprovado',
+    'status.rejected': 'Rejeitado',
     
     // Products
     'products.title': 'Gestão de Produtos',
@@ -585,7 +690,12 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
   const [language, setLanguage] = useState<Language>('es');
 
   const t = (key: string): string => {
-    return translations[language][key as keyof typeof translations[Language]] || key;
+    const translation = translations[language][key as keyof typeof translations[Language]];
+    if (!translation) {
+      console.warn(`Translation missing for key: ${key} in language: ${language}`);
+      return key;
+    }
+    return translation;
   };
 
   return (
